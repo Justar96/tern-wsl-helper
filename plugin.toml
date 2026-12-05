@@ -1,8 +1,9 @@
 schema = 1
 id = "wsl-helper"
 name = "WSL Helper"
-version = "0.3.0"
-description = "Choose Ubuntu WSL or Windows PowerShell for new local tabs, with Omarchy and connection diagnostics."
+version = "0.4.0"
+description = "Choose WSL or native Windows PowerShell for new local tabs, with an ssh shortcut and connection diagnostics."
 icon = "terminal"
 host = "host.luau"
 window = "window.luau"
+styles = ["wsl-helper.css"]

@@ -1,0 +1,17 @@
+/* Tern draws a plugin's cx:pick and cx:prompt over the focused pane. WSL Helper's
+   questions are about the window (which shell a new tab gets, its settings, a
+   report), so they sit where the command palette does: centered over the whole
+   window, whatever pane has the focus.
+
+   They are recognised by their placeholder, which window.luau always starts
+   with "WSL Helper: ". The selectors are Tern's own markup, not a documented
+   hook: if a Tern update renames them the rule stops matching, and the pickers
+   are anchored to the focused pane again. Nothing else breaks. */
+#pick.anchored:has(input[placeholder^='WSL Helper: ']) > .tn-pk {
+	left: 0 !important;
+	right: 0 !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+	top: 12% !important;
+	max-width: calc(100% - 24px);
+}
